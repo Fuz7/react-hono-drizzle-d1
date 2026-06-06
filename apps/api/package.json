@@ -1,0 +1,31 @@
+{
+  "name": "api",
+  "version": "0.0.0",
+  "description": "",
+  "main": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "wrangler dev",
+    "dev:host": "wrangler dev --ip 0.0.0.0",
+    "debug": "wrangler dev --inspector-port 9229",
+    "generate-types": "wrangler types",
+    "db:create": "wrangler d1 create yugioh-trivia-db",
+    "db:generate": "drizzle-kit generate",
+    "db:apply": "drizzle-kit push",
+    "db:push:local": "npx wrangler d1 migrations apply DB --local"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@app/shared": "workspace:*",
+    "drizzle-orm": "^0.45.2",
+    "hono": "^4.12.23"
+  },
+  "devDependencies": {
+    "drizzle-kit": "^0.31.10",
+    "tsx": "^4.22.3",
+    "wrangler": "^4.95.0"
+  }
+}
